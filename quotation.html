@@ -164,6 +164,14 @@
       .submit-button { width:100%; }
       .google-note { max-width:none; text-align:left; }
     }
+
+    .quote-lang{display:flex;align-items:center;gap:6px;max-width:100%;margin-left:auto;padding:3px 6px;border:1px solid #cde0d4;border-radius:10px;background:#fff;color:#15412e}
+    .quote-lang select{max-width:100%;color:#15412e;font:inherit;font-weight:650;font-size:.86rem;border:0;background:#fff;padding:6px 2px;min-height:34px}
+    .quote-lang img{width:23px;height:16px;border-radius:2px;box-shadow:0 0 0 1px #132f2040}
+    html[lang=am] body{font-family:"Noto Sans Ethiopic",Inter,system-ui,sans-serif}
+    .review-alert{margin:0 auto 15px;max-width:1160px;border:1px solid #a4cbb3;background:#e8f4ec;padding:9px 14px;border-radius:12px;color:#16402d;font-size:.87rem;font-weight:650}
+    .example-finish{margin-top:15px;background:#e0f2e6;border:1px solid #badcc5;border-radius:12px;padding:12px 14px;color:#174532;font-size:.9rem}
+    @media(max-width:600px){.site-header{flex-wrap:wrap;gap:7px}.nav-links{flex-wrap:wrap}.quote-lang{margin-left:0}.hero-copy h1{overflow-wrap:anywhere}}
   </style>
 </head>
 <body>
@@ -172,6 +180,7 @@
       <img class="brand-logo" src="https://www.yagi-green.com/wp-content/uploads/go-x/u/df1893c1-50a4-45e9-8d19-f3d05a7419cc/image-384x276.png" width="84" height="60" alt="Yagi GreenVision">
       <span class="wordmark-rest">GreenVision Ethiopia</span>
     </a>
+    <label class="quote-lang"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB2ZXJzaW9uPSIxIj48ZGVmcz48Y2xpcFBhdGggaWQ9ImEiPjxwYXRoIGZpbGwtb3BhY2l0eT0iLjY3IiBkPSJNLTYxLjMxMiAwaDY4Mi42N3Y1MTJoLTY4Mi42N3oiLz48L2NsaXBQYXRoPjwvZGVmcz48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcGF0aD0idXJsKCNhKSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcuNDgpIHNjYWxlKC45NCkiIHN0cm9rZS13aWR0aD0iMXB0Ij48cGF0aCBmaWxsPSIjZmZjNjIxIiBkPSJNLTIzNy45OSAzLjVoMTAzNy45djQ5OGgtMTAzNy45eiIvPjxwYXRoIGZpbGw9IiNlZjIxMTgiIGQ9Ik0tMjQwIDM0Mi41SDc5OS4zVjUxMkgtMjQweiIvPjxwYXRoIGZpbGw9IiMyOThjMDgiIGQ9Ik0tMjM3Ljk5IDBoMTAzOHYxODBoLTEwMzh6Ii8+PGVsbGlwc2UgY3g9IjUzNC4yMiIgcng9IjE5OS42NSIgY3k9IjM1Mi45NyIgdHJhbnNmb3JtPSJtYXRyaXgoLjU0IDAgMCAuNTQgLTI1LjgxIDczLjk1KSIgcnk9IjE5OS42NSIgZmlsbD0iIzAwNmJjNiIvPjxwYXRoIGQ9Ik0yMTQuMjUgMTg4LjJsLTYuNDMyIDQuNTIyIDIzLjQ5NCAzMy4wMiA2LjI2Ni0zLjk5NS0yMy4zMy0zMy41NDZ6bTI5LjQxIDc3Ljk0MmwtOS42Ni02LjczNiAzLjk5LTEyLjY3Ni00OC4xMi42NzItMTMuOTMtMTAuNjY0IDY1LjY5LS43MDggMTIuMTg0LTM2LjkwOCA2LjU0NSAxNC45MjQtMTYuNyA1Mi4wOTh6bTc2LjUyMi03MC42OGwtNi4yNTQtNC43NjQtMjQuMzc4IDMyLjM3NCA1LjcwMyA0Ljc2NiAyNC45My0zMi4zNzV6TTI1NC43NyAyNDcuMDVsMy41MDMtMTEuMjQ1IDEzLjI5LS4wMjQtMTUuMTgyLTQ1LjY3IDUuOTYtMTYuNSAyMC41MjUgNjIuNDEgMzguODY0LjQ2LTEyLjI1IDEwLjc1LTU0LjcxLS4xNzd6bTkwLjY3MiA1MS4xNjVsMi42MTUtNy40MTUtMzguMjk1LTEzLjI2Mi0yLjc4NSA2Ljg5IDM4LjQ2NSAxMy43ODZ6bS02OS4xOC00Ni40MTZsMTEuNzc4LS4xMiA0LjEwNCAxMi42NCAzOC44MDMtMjguNDcgMTcuNTMyLjYwMy01My4wOTYgMzguNjkzIDExLjQ5MyAzNy4xMjctMTMuOTktOC4zNTctMTYuNjMtNTIuMTJ6bS0xOS43NDggMTAyLjA4bDcuODYyLjExLjM2My00MC41MjMtNy40Mi0uNDQ0LS44MSA0MC44NTN6bTIxLjk0NC04MC4zN2wzLjg2NyAxMS4xMjYtMTAuNjczIDcuOTE3IDM5LjM1MyAyNy43MDUgNS4wMTYgMTYuODEtNTMuNTkzLTM3Ljk5LTMxLjUyOCAyMi43MyAzLjQ2LTE1LjkyNSA0NC4xLTMyLjM3NXptLTEwMy4yNyAxMi45OWwyLjMyNSA3LjUxIDM4LjY0Ni0xMi4yMDItMS44OC03LjE5Mi0zOS4wOSAxMS44ODR6bTgzLjIxLTQuMDJsLTkuMzggNy4xMi0xMC44MzUtNy42OTUtMTQuMTU3IDQ1Ljk5Ny0xNC40MzIgOS45NzUgMTkuNTI1LTYyLjcyNy0zMS4zOC0yMi45NCAxNi4yMTQtMS42MzggNDQuNDQgMzEuOTA4eiIgZmlsbD0iI2ZmYzYyMSIvPjwvZz48L3N2Zz4=" alt="" width="23" height="16"><select id="quote-lang" aria-label="Language"><option value="en">English</option><option value="am" lang="am">አማርኛ</option><option value="om" lang="om">Afaan Oromoo</option></select></label>
     <nav class="nav-links" aria-label="Quotation navigation">
       <a href="index.html">EV solar selector</a>
       <a href="https://www.yagi-green.com/">Main website</a>
@@ -237,6 +246,8 @@
                 <option value="home-plus">Home Plus</option>
                 <option value="sofar">Reliable Hybrid Backup – SOFAR</option>
                 <option value="sunwoda">Battery Storage – Sunwoda</option>
+                <option value="goodwe">Smart all-in-one storage – GoodWe ESA</option>
+                <option value="sma">Commercial solar / mini-grid – SMA</option>
                 <option value="sunshare">Compact Backup – Sunshare</option>
                 <option value="ecoflow">Premium Backup – EcoFlow</option>
                 <option value="deye">Advanced Hybrid – Deye</option>
@@ -246,6 +257,21 @@
                 <option value="commercial">Commercial / Mini-Grid</option>
                 <option value="expansion">System Expansion</option>
                 <option value="unsure">Not Sure – I Need Advice</option>
+              </select>
+            </label>
+            <label class="field">
+              <span class="field-label">Project application <span class="optional">— optional</span></span>
+              <select id="application">
+                <option value="">Choose an application</option>
+                <option value="residential">Residential solar and backup</option>
+                <option value="commercial">Commercial solar PV</option>
+                <option value="industrial-storage">Industrial energy storage</option>
+                <option value="factory">Factory power supply</option>
+                <option value="agriculture">Agricultural applications</option>
+                <option value="off-grid">Off-grid systems</option>
+                <option value="mini-grid">Solar mini-grids</option>
+                <option value="generator-hybrid">Generator hybridization</option>
+                <option value="ev">EV charging</option>
               </select>
             </label>
             <label class="field">
@@ -270,12 +296,12 @@
                 <span class="field-label">Approximate budget <span class="optional">— optional</span></span>
                 <select id="budget">
                   <option value="">Choose or leave blank</option>
-                  <option>Under 150,000 ETB</option>
-                  <option>150,000–250,000 ETB</option>
-                  <option>250,000–450,000 ETB</option>
-                  <option>450,000–750,000 ETB</option>
-                  <option>Above 750,000 ETB</option>
-                  <option>Not sure / Please recommend</option>
+                  <option value="Under 150,000 ETB">Under 150,000 ETB</option>
+                  <option value="150,000–250,000 ETB">150,000–250,000 ETB</option>
+                  <option value="250,000–450,000 ETB">250,000–450,000 ETB</option>
+                  <option value="450,000–750,000 ETB">450,000–750,000 ETB</option>
+                  <option value="Above 750,000 ETB">Above 750,000 ETB</option>
+                  <option value="Not sure / Please recommend">Not sure / Please recommend</option>
                 </select>
               </label>
             </div>
@@ -286,9 +312,12 @@
               <div class="component-grid">
                 <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="SOFAR hybrid inverter and battery system"><span><strong>SOFAR</strong><small>Hybrid inverter and battery system</small></span></label>
                 <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="Sunwoda battery energy storage"><span><strong>Sunwoda</strong><small>Battery energy storage solution</small></span></label>
+                <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="GoodWe ESA smart energy storage"><span><strong>GoodWe</strong><small>ESA hybrid inverter and modular battery</small></span></label>
+                <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="SMA commercial solar and microgrids"><span><strong>SMA</strong><small>Commercial PV, storage and microgrids</small></span></label>
                 <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="Deye hybrid system"><span><strong>Deye</strong><small>Hybrid inverter and storage</small></span></label>
                 <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="FENECON premium storage"><span><strong>FENECON</strong><small>Premium battery storage</small></span></label>
                 <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="EcoFlow portable backup"><span><strong>EcoFlow</strong><small>Portable premium backup</small></span></label>
+                <label class="choice component-choice"><input name="preferred-component" type="checkbox" value="Sunshare compact battery backup"><span><strong>Sunshare</strong><small>Compact solar and battery backup</small></span></label>
                 <label class="choice component-choice"><input id="no-component-preference" name="preferred-component" type="checkbox" value="No preference — please recommend"><span><strong>No preference</strong><small>Let Yagi recommend the suitable option</small></span></label>
               </div>
             </fieldset>
@@ -296,6 +325,27 @@
 
           <section class="quote-section">
             <h3>3. EV and additional details</h3>
+            <label class="field">
+              <span class="field-label">Requested model <span class="optional">— optional</span></span>
+              <select id="preferred-model">
+                <option value="">Choose or leave blank</option>
+                <optgroup label="GoodWe ESA">
+                  <option value="GW8K-ETA-G20">GW8K-ETA-G20</option>
+                  <option value="GW20K-ETA-G20">GW20K-ETA-G20</option>
+                </optgroup>
+                <optgroup label="SMA Sunny Tripower X">
+                  <option value="STP 50-80">STP 50-80</option>
+                  <option value="STP 60-80">STP 60-80</option>
+                </optgroup>
+                <optgroup label="SMA Sunny Island X">
+                  <option value="SI30-20">SI30-20</option>
+                  <option value="SI50-20">SI50-20</option>
+                </optgroup>
+                <optgroup label="SMA">
+                  <option value="SMA Hybrid Controller">SMA Hybrid Controller</option>
+                </optgroup>
+              </select>
+            </label>
             <p class="section-help">This helps us allow for EV charging now or in a future expansion.</p>
             <fieldset class="field" style="border:0;padding:0;margin:0 0 16px">
               <legend class="field-label" style="margin-bottom:9px">Do you own or plan to buy an electric vehicle? *</legend>
@@ -365,11 +415,16 @@
         deye:['Advanced Hybrid – Deye','Home Backup'],
         fenecon:['Premium Storage – FENECON','Home Backup'],
         business:['Business Backup','Business Backup'],
+        goodwe:['Home Basic','Home Backup'],
+        sma:['Commercial / Mini-Grid','Commercial / Mini-Grid Solution'],
         ev:['Solar + EV Charging','Solar + EV Charging'],
         commercial:['Commercial / Mini-Grid','Commercial / Mini-Grid Solution'],
         expansion:['Not Sure','System Expansion'],
         unsure:['Not Sure','Not Sure – I Need Advice']
       };
+      const hasOwn = (object,key) => Object.prototype.hasOwnProperty.call(object,key);
+      const applicationMap = {"residential":"Residential solar and backup","commercial":"Commercial solar PV","industrial-storage":"Industrial energy storage","factory":"Factory power supply","agriculture":"Agricultural applications","off-grid":"Off-grid systems","mini-grid":"Solar mini-grids","generator-hybrid":"Generator hybridization","ev":"EV charging"};
+      const validModels = new Set(["GW8K-ETA-G20","GW20K-ETA-G20","STP 50-80","STP 60-80","SI30-20","SI50-20","SMA Hybrid Controller"]);
       const durationMap = {
         '2-4':['2–4 hours','2–4 hours'],
         '4-8':['4–8 hours','4–8 hours'],
@@ -428,7 +483,16 @@
         const componentNote = preferredComponents.length
           ? `Preferred technology / components: ${preferredComponents.join(', ')}`
           : '';
-        const combinedAdditional = [componentNote, additional].filter(Boolean).join('\n\n');
+        const projectApplication = applicationMap[document.querySelector('#application').value];
+        const model = document.querySelector('#preferred-model').value;
+        const solutionFamily = ({goodwe:'GoodWe ESA',sma:'SMA commercial solar / mini-grid'})[document.querySelector('#solution').value];
+        const combinedAdditional = [
+          solutionFamily ? `Selected solution: ${solutionFamily}` : '',
+          componentNote,
+          projectApplication ? `Project application: ${projectApplication}` : '',
+          validModels.has(model) ? `Requested model: ${model}` : '',
+          additional
+        ].filter(Boolean).join('\n\n');
 
         setValue('#solution-old',solution[0]);
         setValue('#solution-new',solution[1]);
@@ -445,7 +509,8 @@
 
         submitted = true;
         button.disabled = true;
-        button.textContent = 'Sending…';
+        buttonText = 'Sending…';
+        button.textContent = tr(buttonText);
         frame.hidden = true;
         success.classList.remove('show');
       });
@@ -454,14 +519,19 @@
         if (!submitted) return;
         submitted = false;
         button.disabled = false;
-        button.textContent = 'Send quotation request';
+        buttonText = 'Send quotation request';
+        button.textContent = tr(buttonText);
         success.classList.add('show');
         frame.hidden = false;
         success.scrollIntoView({behavior:'smooth',block:'nearest'});
       });
 
       const params = new URLSearchParams(location.search);
-      if (params.get('solution') && solutionMap[params.get('solution')]) {
+      const app = params.get('application') || (params.get('solution') === 'ev' ? 'ev' : '');
+      if (app && hasOwn(applicationMap,app)) setValue('#application',app);
+      const model = params.get('model');
+      if (validModels.has(model)) setValue('#preferred-model',model);
+      if (params.get('solution') && hasOwn(solutionMap,params.get('solution'))) {
         document.querySelector('#solution').value = params.get('solution');
       }
       if (params.get('message')) {
@@ -477,6 +547,47 @@
       const requestedBrand = (params.get('brand') || params.get('solution') || '').toLowerCase();
       const preferredChoice = componentChoices.find(choice => choice.value.toLowerCase().startsWith(requestedBrand + ' '));
       if (preferredChoice) preferredChoice.checked = true;
+      const translations = {"EV solar selector":["የEV የፀሐይ ቻርጀር መምረጫ","Filannoo chaarjii EV"],"Main website":["ዋና ድረ ገጽ","Marsariitii ijoo"],"Personalized solar recommendation":["ለእርስዎ የተዘጋጀ የፀሐይ ኃይል ምክር","Gorsa anniisaa aduu isiniif qophaa'e"],"Tell us what reliable power means to you.":["የኃይል ፍላጎትዎን ይንገሩን።","Fedhii humna keessanii nutti himaa."],"Share your location, essential loads and backup goals. Yagi GreenVision will review the details and recommend an affordable, expandable system for Ethiopia.":["ቦታዎን፣ ዋና ዋና ጭነቶችንና የምትክ ኃይል ፍላጎትዎን ያጋሩን። Yagi GreenVision ዝርዝሩን ገምግሞ ለኢትዮጵያ ሁኔታ የሚስማማ፣ በአቅምዎ የሚገኝና ሊሰፋ የሚችል ስርዓት ይመክራል።","Bakka, ba'aa barbaachisaa fi fedhii humna bakkabu'aa keessanii nuuf ibsaa. Yagi GreenVision bal'ina isaa ilaalee, sirna baasii keessanitti madaaluu, babal'achuu danda'uu fi haala Itoophiyaaf mijatu ni gorsa."],"What happens next":["ቀጥሎ ምን ይሆናል?","Itti aansuun maal ta'a?"],"A practical recommendation—not a generic package.":["ለፕሮጀክትዎ የሚስማማ ምክር።","Gorsa pirojektii keessaniif mijatu."],"Your answers help our engineers balance affordability, reliable backup and future expansion.":["መልሶችዎ መሐንዲሶቻችን ተመጣጣኝ ዋጋን፣ አስተማማኝ ምትክንና የወደፊት ማስፋፋትን እንዲያጣምሩ ያግዛሉ።","Deebiin keessan injinaroota keenya baasii, humna bakkabu'aa amanamaa fi babal'ina gara fuulduraa madaalchuuf gargaara."],"We review":["እንገመግማለን","Ni qoranna"],"Your loads, location, budget and backup target.":["ጭነቶችን፣ ቦታን፣ በጀትንና የምትክ ፍላጎትን።","Ba'aa, bakka, baajata fi fedhii humna bakkabu'aa keessanii."],"We recommend":["እንመክራለን","Ni gorsina"],"A suitable PV, battery and inverter configuration.":["ተስማሚ የፀሐይ ፓነል፣ ባትሪና ኢንቨርተር ጥምረት።","Qindaa'ina paanaalii aduu, baatirii fi inverterii mijatu."],"We verify":["እናረጋግጣለን","Ni mirkaneessina"],"Final sizing follows a site and electrical assessment.":["የመጨረሻ አቅም የሚወሰነው ከቦታና ከኤሌክትሪክ ምርመራ በኋላ ነው።","Dandeettiin dhumaa qorannoo bakka fi elektirikii booda murtaa'a."],"Local support":["የአካባቢ ድጋፍ","Deeggarsa naannoo"],"German engineering":["የጀርመን ምህንድስና","Injiniringii Jarmanii"],"Expandable systems":["ሊሰፉ የሚችሉ ስርዓቶች","Sirna babal'achuu danda'u"],"Request a quote":["የዋጋ ጥያቄ","Gaaffii gatii"],"Your project details":["የፕሮጀክትዎ ዝርዝር","Bal'ina pirojektii keessanii"],"* Required":["* አስፈላጊ","* Dirqama"],"1. Contact and location":["1. መገናኛና ቦታ","1. Qunnamtii fi bakka"],"So the Yagi team can discuss the recommendation with you.":["የYagi ቡድን ስለ ምክሩ ከእርስዎ ጋር እንዲወያይ።","Gareen Yagi gorsa irratti isin waliin akka mari'atuuf."],"Full name *":["ሙሉ ስም *","Maqaa guutuu *"],"Phone / WhatsApp *":["ስልክ / WhatsApp *","Bilbila / WhatsApp *"],"Email":["ኢሜይል","Imeelii"],"— optional":["— አማራጭ","— filannoo"],"City / location *":["ከተማ / ቦታ *","Magaalaa / bakka *"],"Addis Ababa, Adama, Hawassa…":["አዲስ አበባ፣ አዳማ፣ ሐዋሳ…","Finfinnee, Adaamaa, Hawaasaa…"],"2. Energy requirement":["2. የኃይል ፍላጎት","2. Fedhii humnaa"],"Choose the closest option. Our team will refine it with you.":["ለፍላጎትዎ የቀረበውን ይምረጡ። ቡድናችን ከእርስዎ ጋር ያጣራዋል።","Filannoo fedhii keessanitti dhiyaatu filadhaa. Gareen keenya isin waliin bal'ina isaa ni qopheessa."],"Which solution are you interested in? *":["የትኛውን መፍትሔ ይፈልጋሉ? *","Furmaata kam barbaaddu? *"],"Choose a solution":["መፍትሔ ይምረጡ","Furmaata filadhaa"],"Essential Backup":["ለመሠረታዊ ፍላጎት ምትክ ኃይል","Humna bakkabu'aa ba'aa bu'uuraatiif"],"Home Basic":["መሠረታዊ የቤት ጥቅል","Paakeejii manaa bu'uuraa"],"Home Plus":["የቤት ተጨማሪ ጥቅል","Paakeejii manaa dabalataa"],"Reliable Hybrid Backup – SOFAR":["ጥምር ምትክ ኃይል – SOFAR","Humna bakkabu'aa makaa – SOFAR"],"Battery Storage – Sunwoda":["የባትሪ ማከማቻ – Sunwoda","Kuusaa baatirii – Sunwoda"],"Compact Backup – Sunshare":["የታመቀ ምትክ ኃይል – Sunshare","Humna bakkabu'aa bakka xiqqaa fudhatu – Sunshare"],"Premium Backup – EcoFlow":["የላቀ ምትክ ኃይል – EcoFlow","Humna bakkabu'aa sadarkaa olaanaa – EcoFlow"],"Advanced Hybrid – Deye":["የላቀ ጥምር ስርዓት – Deye","Sirna makaa sadarkaa olaanaa – Deye"],"Premium Storage – FENECON":["የላቀ ማከማቻ – FENECON","Kuusaa sadarkaa olaanaa – FENECON"],"Business Backup":["የንግድ ምትክ ኃይል","Humna bakkabu'aa daldalaaf"],"Solar + EV Charging":["የፀሐይ ኃይል እና የEV ቻርጅ","Aduu fi chaarjii EV"],"Commercial / Mini-Grid":["ንግድ / አነስተኛ ግሪድ","Daldala / giiridii xiqqaa"],"System Expansion":["ስርዓት ማስፋፋት","Sirna babal'isuu"],"Not Sure – I Need Advice":["እርግጠኛ አይደለሁም፤ ምክር እፈልጋለሁ","Hin mirkaneeffanne; gorsa nan barbaada"],"Smart all-in-one storage – GoodWe ESA":["የተቀናጀ ዘመናዊ ማከማቻ – GoodWe ESA","Kuusaa sammartii walitti qindaa'e – GoodWe ESA"],"Commercial solar / mini-grid – SMA":["የንግድ የፀሐይ ኃይል / አነስተኛ ግሪድ – SMA","Aduu daldalaa / giiridii xiqqaa – SMA"],"Project application":["የፕሮጀክት አጠቃቀም","Itti fayyadama pirojektii"],"Choose an application":["አጠቃቀም ይምረጡ","Itti fayyadama filadhaa"],"Residential solar and backup":["የቤት የፀሐይ ኃይልና ምትክ","Aduu fi humna bakkabu'aa manaaf"],"Commercial solar PV":["የንግድ የፀሐይ ኃይል","Anniisaa aduu daldalaaf"],"Industrial energy storage":["የኢንዱስትሪ ኃይል ማከማቻ","Kuusaa anniisaa industiriif"],"Factory power supply":["የፋብሪካ ኃይል አቅርቦት","Dhiyeessii humna warshaaf"],"Agricultural applications":["የግብርና አጠቃቀም","Itti fayyadama qonnaaf"],"Off-grid systems":["ከግሪድ ውጭ ስርዓቶች","Sirna giiridiin ala"],"Solar mini-grids":["አነስተኛ የፀሐይ ኃይል ግሪዶች","Giiridii xixiqqaa aduu"],"Generator hybridization":["ጀነሬተርን ከሌላ ምንጭ ጋር ማጣመር","Jeneereetaraa madda humnaa biraa waliin makuu"],"EV charging":["የEV ቻርጅ","Chaarjii EV"],"Requested model":["የተጠየቀው ሞዴል","Moodeela gaafatame"],"What would you like to power? *":["ምን ማስኬድ ይፈልጋሉ? *","Meeshaalee kam hojjechiisuu barbaaddu? *"],"Example: 8 lights, TV, Wi-Fi router, refrigerator, laptops, phone chargers and a water pump.":["ለምሳሌ፦ 8 መብራቶች፣ ቲቪ፣ ዋይፋይ፣ ፍሪጅ፣ ላፕቶፖች፣ ስልክ ቻርጀሮችና የውሃ ፓምፕ።","Fakkeenyaaf: ibsaa 8, TV, Wi-Fi, firijii, laptop, chaarjii bilbilaa fi paampii bishaanii."],"Required backup duration *":["አስፈላጊ የምትክ ጊዜ *","Yeroo humni bakkabu'aa barbaachisu *"],"Choose a duration":["የጊዜ ርዝመት ይምረጡ","Yeroo filadhaa"],"2–4 hours":["2–4 ሰዓት","Sa'aatii 2–4"],"4–8 hours":["4–8 ሰዓት","Sa'aatii 4–8"],"8–12 hours":["8–12 ሰዓት","Sa'aatii 8–12"],"Overnight":["ሌሊቱን ሙሉ","Halkan guutuu"],"Full day":["ሙሉ ቀን","Guyyaa guutuu"],"More than one day":["ከአንድ ቀን በላይ","Guyyaa tokkoo ol"],"Not sure":["እርግጠኛ አይደለሁም","Hin mirkaneeffanne"],"Approximate budget":["ግምታዊ በጀት","Baajata tilmaamaa"],"Choose or leave blank":["ይምረጡ ወይም ባዶ ይተዉት","Filadhaa yookaan duwwaa dhiisaa"],"Under 150,000 ETB":["ከ150,000 ብር በታች","Birrii 150,000 gadi"],"150,000–250,000 ETB":["150,000–250,000 ብር","Birrii 150,000–250,000"],"250,000–450,000 ETB":["250,000–450,000 ብር","Birrii 250,000–450,000"],"450,000–750,000 ETB":["450,000–750,000 ብር","Birrii 450,000–750,000"],"Above 750,000 ETB":["ከ750,000 ብር በላይ","Birrii 750,000 ol"],"Not sure / Please recommend":["እርግጠኛ አይደለሁም፤ ምክር ይስጡኝ","Hin mirkaneeffanne; na gorsaa"],"Preferred technology / components":["የሚመርጡት ቴክኖሎጂ / መሣሪያ","Teeknooloojii / meeshaa filattan"],"Select any technologies you prefer. Yagi will confirm compatibility and recommend the best configuration.":["የሚፈልጉትን ቴክኖሎጂ ይምረጡ። Yagi ተስማሚነትን አጣርቶ የሚስማማውን ጥምረት ይመክራል።","Teeknooloojii barbaaddan filadhaa. Yagi walsimsiisummaa isaa mirkaneessee qindaa'ina mijatu ni gorsa."],"Hybrid inverter and battery system":["ጥምር ኢንቨርተርና ባትሪ","Inverterii makaa fi baatirii"],"Battery energy storage solution":["የባትሪ ኃይል ማከማቻ","Kuusaa anniisaa baatirii"],"Hybrid inverter and storage":["ጥምር ኢንቨርተርና ማከማቻ","Inverterii makaa fi kuusaa"],"Premium battery storage":["የላቀ የባትሪ ማከማቻ","Kuusaa baatirii sadarkaa olaanaa"],"Portable premium backup":["የላቀ ተንቀሳቃሽ ምትክ ኃይል","Humna bakkabu'aa socho'aa sadarkaa olaanaa"],"ESA hybrid inverter and modular battery":["የESA ጥምር ኢንቨርተርና ሞጁላር ባትሪ","Inverterii makaa ESA fi baatirii mojuulaa"],"Commercial PV, storage and microgrids":["የንግድ የፀሐይ ኃይል፣ ማከማቻና አነስተኛ ግሪድ","Aduu daldalaa, kuusaa fi giiridii xixiqqaa"],"Compact solar and battery backup":["የታመቀ የፀሐይና ባትሪ ምትክ","Aduu fi baatirii bakkabu'aa bakka xiqqaa fudhatu"],"No preference":["የተለየ ምርጫ የለኝም","Filannoo addaa hin qabu"],"Let Yagi recommend the suitable option":["Yagi ተስማሚውን አማራጭ ይምከር","Yagi filannoo mijatu haa gorsu"],"3. EV and additional details":["3. ኤሌክትሪክ መኪናና ተጨማሪ ዝርዝር","3. EV fi bal'ina dabalataa"],"This helps us allow for EV charging now or in a future expansion.":["ለአሁን ወይም ለወደፊት የEV ቻርጅ አቅምን እንድናካትት ይረዳናል።","Amma yookaan gara fuulduraatti dandeettii chaarjii EV akka karoorfannu nu gargaara."],"Do you own or plan to buy an electric vehicle? *":["የኤሌክትሪክ መኪና አለዎት ወይስ ለመግዛት አስበዋል? *","Konkolaataa elektirikii qabduu moo bituuf karoorfattanii jirtu? *"],"I own an EV":["የEV መኪና አለኝ","EV qaba"],"Planning to buy":["ለመግዛት አስቤያለሁ","Bituuf karoora qaba"],"No":["የለኝም","Hin qabu"],"EV brand / model":["የEV አምራች / ሞዴል","Maqaa oomishtaa / moodeela EV"],"Example: BYD Seagull / ATTO 1":["ለምሳሌ፦ BYD Seagull / ATTO 1","Fakkeenyaaf: BYD Seagull / ATTO 1"],"Message / additional information":["መልእክት / ተጨማሪ መረጃ","Ergaa / odeeffannoo dabalataa"],"Existing solar equipment, preferred brands, installation details or questions.":["ነባር የፀሐይ መሣሪያዎች፣ የሚመርጧቸው አምራቾች፣ የመጫኛ ዝርዝሮች ወይም ጥያቄዎች።","Meeshaalee aduu jiran, oomishtoota filattan, bal'ina dhaabbii yookaan gaaffilee."],"I agree that my information may be stored and processed so Yagi GreenVision can review my requirements and contact me. I can withdraw this consent at any time.":["Yagi GreenVision ፍላጎቴን እንዲገመግምና እንዲያነጋግረኝ መረጃዬን ለማስቀመጥና ለመጠቀም እስማማለሁ። ፈቃዴን በማንኛውም ጊዜ መሻር እችላለሁ።","Yagi GreenVision fedhii koo akka qoratuu fi na qunnamuuf odeeffannoon koo akka kuufamuu fi itti fayyadaman nan hayyama. Hayyama kana yeroo barbaadetti deebisuu nan danda'a."],"Send quotation request":["የዋጋ ጥያቄውን ይላኩ","Gaaffii gatii ergaa"],"Sending…":["በመላክ ላይ…","Ergaa jira…"],"We use your details to review your project and contact you about your request.":["መረጃዎን ፕሮጀክትዎን ለመገምገምና ስለ ጥያቄዎ ለማነጋገር እንጠቀማለን።","Odeeffannoo keessan pirojektii qorachuu fi waa'ee gaaffii keessanii isin qunnamuuf itti fayyadamna."],"Check your submission confirmation below.":["የመላኩን ማረጋገጫ ከዚህ በታች ይመልከቱ።","Mirkaneessa ergaa armaan gaditti ilaalaa."],"A successful submission is confirmed in the response below. If an error appears, update your details and resend, or contact Yagi directly.":["ጥያቄው ከደረሰ ማረጋገጫው ከዚህ በታች ይታያል። ስህተት ከታየ መረጃውን አስተካክለው ደግመው ይላኩ ወይም Yagiን በቀጥታ ያግኙ።","Ergaan yoo ga'e mirkaneessi isaa as jala mul'ata. Yoo dogoggorri mul'ate odeeffannoo sirreessaa deebisaa ergaa yookaan Yagi kallattiin qunnamaa."],"Need help?":["እርዳታ ይፈልጋሉ?","Gargaarsa barbaadduu?"],"Contact Yagi on WhatsApp":["Yagiን በWhatsApp ያግኙ","Yagi karaa WhatsApp qunnamaa"],"or":["ወይም","yookaan"],"email info@yagi-green.com":["ወደ info@yagi-green.com ይጻፉ","Gara info@yagi-green.com barreessaa"],"Reliable power when you need it most.":["በሚያስፈልግዎ ጊዜ አስተማማኝ ኃይል።","Humna amanamaa yeroo isin barbaachisutti."],"Yagi GreenVision Ethiopia website":["የYagi GreenVision Ethiopia ድረ ገጽ","Marsariitii Yagi GreenVision Ethiopia"],"Quotation navigation":["የዋጋ ጥያቄ ማውጫ","Tarree gaaffii gatii"],"Quotation submission confirmation":["የዋጋ ጥያቄ መላክ ማረጋገጫ","Mirkaneessa ergaa gaaffii gatii"],"Language":["ቋንቋ","Afaan"],"Preview only. Use sample information. This form does not send an inquiry.":["ለቅድመ እይታ ብቻ። የምሳሌ መረጃ ይጠቀሙ፤ ቅጹ ጥያቄ አይልክም።","Dursa ilaalcha qofa. Odeeffannoo fakkeenyaa fayyadamaa. Unki kun gaaffii hin ergu."],"Test quotation request":["የዋጋ ጥያቄውን ይሞክሩ","Gaaffii gatii yaalaa"],"Preview check passed. The selections were captured; nothing was sent.":["ሙከራው ተሳክቷል። ምርጫዎቹ ተመዝግበዋል፤ ጥያቄ አልተላከም።","Qorannoon milkaa'e. Filannoon qabameera; ergaan hin ergamne."],"Request a Quote — Yagi GreenVision Ethiopia":["የዋጋ ጥያቄ — Yagi GreenVision Ethiopia","Gaaffii gatii — Yagi GreenVision Ethiopia"],"Back to preview":["ወደ ቅድመ እይታ ተመለስ","Gara dursa ilaalchaatti deebi'aa"]};
+      const languageMenu = document.querySelector('#quote-lang');
+      const translated = [];
+      const tree = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+        acceptNode(node) {
+          if (node.parentElement.closest('script,style,#quote-lang,#submit-button,[data-quote-english]')) return NodeFilter.FILTER_REJECT;
+          return hasOwn(translations,node.nodeValue.trim()) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+        }
+      });
+      while (tree.nextNode()) {
+        const node=tree.currentNode;
+        const key=node.nodeValue.trim();
+        translated.push([node,key,node.nodeValue.match(/^\s*/)[0],node.nodeValue.match(/\s*$/)[0]]);
+      }
+      const named=[...document.querySelectorAll('[placeholder],[aria-label],iframe[title]')].flatMap(node =>
+        ['placeholder','aria-label','title'].map(attr=>[node,attr,node.getAttribute(attr)])
+          .filter(([, , key])=>key&&hasOwn(translations,key)));
+      let locale='en';
+      let buttonText="Send quotation request";
+      const tr=(key,l=locale)=> l==='en'||!hasOwn(translations,key) ? key : translations[key][l==='am'?0:1];
+      function setLocale(next){
+        if(!['en','am','om'].includes(next))return;
+        locale=next;
+        document.documentElement.lang=locale;
+        document.title=tr('Request a Quote — Yagi GreenVision Ethiopia');
+        languageMenu.value=locale;
+        translated.forEach(([node,key,prefix,suffix])=>node.nodeValue=prefix+tr(key)+suffix);
+        named.forEach(([node,attr,key])=>node.setAttribute(attr,tr(key)));
+        button.textContent=tr(buttonText);
+      }
+      languageMenu.addEventListener('change',()=>setLocale(languageMenu.value));
+      if(window.parent!==window&&false){
+        addEventListener('message',e=>{
+          if(e.source===window.parent&&e.data?.type==='yagi-preview-language')setLocale(e.data.locale);
+        });
+        if('ResizeObserver' in window)new ResizeObserver(()=>{
+          window.parent.postMessage({type:'yagi-preview-height',height:document.body.scrollHeight},'*');
+        }).observe(document.body);
+      }
+
+      setLocale(params.get('lang') || 'en');
     })();
   </script>
 </body>

@@ -184,15 +184,18 @@ assert.ok(scriptStart > 7 && scriptEnd > scriptStart, "Quotation interaction scr
 const quotationScript = new vm.Script(quotation.slice(scriptStart, scriptEnd), { filename: "quotation-inline.js" });
 const quoteElements = Object.fromEntries([
   '#quote-form', '#form-target', '#submit-button', '#success', '#solution', '#duration',
-  '#loads', '#budget', '#additional', '#ev-model', '#ev-model-field',
+  '#loads', '#budget', '#additional', '#ev-model', '#ev-model-field', '#application', '#preferred-model', '#quote-lang',
   '#solution-old', '#solution-new', '#loads-old', '#loads-new', '#duration-old', '#duration-new',
   '#budget-old', '#budget-new', '#ev-old', '#ev-new', '#additional-old', '#additional-new'
 ].map(id => [id, new Element()]));
-const componentInputs = ['SOFAR hybrid inverter and battery system', 'Sunwoda battery energy storage', 'No preference — please recommend'].map(value => new Element(value));
+const componentInputs = ['SOFAR hybrid inverter and battery system', 'Sunwoda battery energy storage', 'No preference — please recommend', 'GoodWe ESA smart energy storage', 'SMA commercial solar and microgrids', 'Sunshare compact battery backup'].map(value => new Element(value));
 const evInputs = ['own', 'plan', 'no'].map(value => new Element(value));
 evInputs[0].checked = true;
 quoteElements['#quote-form'].checkValidity = () => true;
 const quoteDocument = {
+  body: new Element(),
+  documentElement: new Element(),
+  createTreeWalker() { return { nextNode() { return null; } }; },
   querySelector(selector) {
     if (selector === '#no-component-preference') return componentInputs[2];
     if (selector === 'input[name="ev-visible"]:checked') return evInputs.find(input => input.checked);
@@ -202,10 +205,14 @@ const quoteDocument = {
   querySelectorAll(selector) {
     if (selector === 'input[name="preferred-component"]') return componentInputs;
     if (selector === 'input[name="ev-visible"]') return evInputs;
+    if (selector === '[placeholder],[aria-label],iframe[title]') return [];
     throw new Error(`Unexpected quotation selector: ${selector}`);
   }
 };
-quotationScript.runInNewContext({document: quoteDocument, URLSearchParams, location: {search:'?solution=sunwoda&vehicle=BYD%20ATTO%203&package=Home%20Storage&message=Existing%20system'}, console});
+const runQuote = search => quotationScript.runInNewContext({
+  document: quoteDocument, NodeFilter: {SHOW_TEXT:4}, window:{}, URLSearchParams, location:{search}, console
+});
+runQuote('?solution=sunwoda&vehicle=BYD%20ATTO%203&package=Home%20Storage&message=Existing%20system');
 assert.equal(quoteElements['#solution'].value, 'sunwoda', 'A solution card preselects its solution');
 assert.equal(quoteElements['#ev-model'].value, 'BYD ATTO 3', 'EV handoff fills the model field');
 assert.equal(componentInputs[1].checked, true, 'Sunwoda card carries the component preference');
@@ -226,4 +233,24 @@ evInputs[2].listeners.change();
 assert.equal(quoteElements['#ev-model-field'].hidden, true, 'No EV hides the model question');
 assert.equal(quoteElements['#ev-model'].disabled, true, 'A hidden EV model is excluded from submission');
 
+// Use the original backend choices and pass the new data through its
+// additional-information field, independently of the visitor's language.
+for (const item of [
+  {solution:'goodwe', pref:3, brand:'GoodWe', application:'commercial', label:'Commercial solar PV', model:'GW20K-ETA-G20', lang:'om', backend:'Home Backup'},
+  {solution:'sma', pref:4, brand:'SMA', application:'mini-grid', label:'Solar mini-grids', model:'SI50-20', lang:'am', backend:'Commercial / Mini-Grid Solution'}
+]) {
+  componentInputs.forEach(input => {input.checked=false;});
+  runQuote('?'+new URLSearchParams(item));
+  assert.equal(quoteElements['#solution'].value,item.solution);
+  assert.equal(quoteElements['#application'].value,item.application);
+  assert.equal(quoteElements['#preferred-model'].value,item.model);
+  assert.equal(quoteDocument.documentElement.lang,item.lang);
+  assert.equal(componentInputs[item.pref].checked,true);
+  quoteElements['#quote-form'].listeners.submit({preventDefault() { throw new Error('Valid quotation should submit'); }});
+  assert.equal(quoteElements['#solution-new'].value,item.backend);
+  assert.ok(quoteElements['#additional-new'].value.includes(`Project application: ${item.label}`));
+  assert.ok(quoteElements['#additional-new'].value.includes(`Requested model: ${item.model}`));
+  assert.ok(quoteElements['#additional-new'].value.includes(componentInputs[item.pref].value));
+  assert.equal(quoteElements['#additional-old'].value,quoteElements['#additional-new'].value);
+}
 console.log("All Yagi selector and quotation validation checks passed.");
